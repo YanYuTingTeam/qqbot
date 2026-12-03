@@ -158,7 +158,7 @@ async def MessageHandleAll(command: str, args: list, message: GroupMessage) -> s
     openid = message.author.member_openid
     allow_run, ban_sec = check_user_limit(openid)
     if not allow_run:
-        await sendMessage.text(f"你调用的太快了! 还需要等待 {ban_sec} 秒才能再次使用命令", message)
+        #await sendMessage.text(f"你调用的太快了! 还需要等待 {ban_sec} 秒才能再次使用命令", message)
         return
     await _run_command(api_module_path, sub_command, sub_args, message, is_at=False)
 
